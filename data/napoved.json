@@ -5,22 +5,22 @@
    "days": 5,
    "f": "petrol95",
    "from": "2026-12-08",
-   "known": 3,
-   "market": 0.023396,
+   "known": 4,
+   "market": 0.027215,
    "p": 1.431,
    "status": "first",
-   "updated": "2026-12-03"
+   "updated": "2026-12-04"
   },
   {
    "c": "SI",
    "days": 5,
    "f": "diesel",
    "from": "2026-12-08",
-   "known": 3,
-   "market": 0.021025,
-   "p": 1.694,
+   "known": 4,
+   "market": 0.014644,
+   "p": 1.679,
    "status": "first",
-   "updated": "2026-12-03"
+   "updated": "2026-12-04"
   }
  ]
 }
