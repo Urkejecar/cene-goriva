@@ -4,23 +4,23 @@
    "c": "SI",
    "days": 5,
    "f": "petrol95",
-   "from": "2026-12-08",
-   "known": 5,
-   "market": 0.026628,
-   "p": 1.427,
-   "status": "final",
-   "updated": "2026-12-07"
+   "from": "2026-12-15",
+   "known": 1,
+   "market": 0.002375,
+   "p": 1.431,
+   "status": "first",
+   "updated": "2026-12-08"
   },
   {
    "c": "SI",
    "days": 5,
    "f": "diesel",
-   "from": "2026-12-08",
-   "known": 5,
-   "market": 0.001896,
-   "p": 1.668,
-   "status": "final",
-   "updated": "2026-12-07"
+   "from": "2026-12-15",
+   "known": 1,
+   "market": -0.070574,
+   "p": 1.582,
+   "status": "first",
+   "updated": "2026-12-08"
   }
  ]
 }
