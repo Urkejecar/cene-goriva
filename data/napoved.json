@@ -1,26 +1,3 @@
 {
- "forecasts": [
-  {
-   "c": "SI",
-   "days": 5,
-   "f": "petrol95",
-   "from": "2026-12-15",
-   "known": 5,
-   "market": 0.007365,
-   "p": 1.533,
-   "status": "final",
-   "updated": "2026-12-14"
-  },
-  {
-   "c": "SI",
-   "days": 5,
-   "f": "diesel",
-   "from": "2026-12-15",
-   "known": 5,
-   "market": -0.084234,
-   "p": 1.677,
-   "status": "final",
-   "updated": "2026-12-14"
-  }
- ]
+ "forecasts": []
 }
