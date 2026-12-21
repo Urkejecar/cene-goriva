@@ -1,10 +1,10 @@
 {
  "napoved": {
-  "alerted_at": "2026-12-20T16:01:09Z",
+  "alerted_at": "2026-12-21T16:01:10Z",
   "failing_since": "2026-12-15T10:01:08Z"
  },
  "si_gov": {
-  "alerted_at": "2026-12-20T16:01:09Z",
+  "alerted_at": "2026-12-21T16:01:10Z",
   "failing_since": "2026-12-15T09:01:11Z"
  }
 }
