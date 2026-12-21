@@ -1,4 +1,7 @@
 {
+ "hr_mzoe": {
+  "failing_since": "2026-12-21T23:01:18Z"
+ },
  "napoved": {
   "alerted_at": "2026-12-21T16:01:10Z",
   "failing_since": "2026-12-15T10:01:08Z"
